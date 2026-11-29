@@ -1,0 +1,21 @@
+# IDE
+.vscode/
+.cursor/
+.idea/
+.zed/
+
+# Internal AI docs
+.ai/
+wiki/
+
+# Rust / Cargo
+target
+
+# Secrets and logs
+.env
+.env.*
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,37 @@
+[package]
+name = "rumenx-solitaire"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+authors = ["Rumen Damyanov <contact@rumenx.com>"]
+description = "Klondike solitaire rules as a Rust library."
+license = "MIT"
+repository = "https://github.com/RumenDamyanov/rust-solitaire"
+readme = "README.md"
+keywords = ["solitaire", "klondike", "cards", "game"]
+categories = ["games"]
+include = [
+    "src/**/*",
+    "Cargo.toml",
+    "Cargo.lock",
+    "LICENSE.md",
+    "README.md",
+    "CHANGELOG.md",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+]
+
+[dependencies]
+rand = "0.10"
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+
+[dev-dependencies]
+serde_json = "1"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
