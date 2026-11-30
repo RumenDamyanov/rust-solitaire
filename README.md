@@ -1,5 +1,7 @@
 # rust-solitaire
 
+[![crates.io](https://img.shields.io/crates/v/rumenx-solitaire.svg)](https://crates.io/crates/rumenx-solitaire)
+
 Klondike solitaire rules as a Rust library. Version 0.1.0 deals one 52-card game from a seed, draws one card at a time, and accepts or rejects each move. The same seed deals the same layout.
 
 Draw-3, Spider, and FreeCell are not in this version.
@@ -54,7 +56,11 @@ cargo audit
 ## Related projects
 
 - [rust-solitaire](https://github.com/RumenDamyanov/rust-solitaire) — this library
-- [solitaire-app](https://github.com/RumenDamyanov/solitaire-app) — desktop window that will call this crate
+- [solitaire-app](https://github.com/RumenDamyanov/solitaire-app) — desktop window that calls this crate
+
+## Publish
+
+Publishing a GitHub release runs [publish.yml](.github/workflows/publish.yml). The release tag must be `v` plus the version in `Cargo.toml`, such as `v0.1.0`. The workflow checks formatting, Clippy, and tests, then publishes `rumenx-solitaire` with `CARGO_REGISTRY_TOKEN`.
 
 ## Project documents
 

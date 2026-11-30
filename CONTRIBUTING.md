@@ -26,3 +26,5 @@ cargo audit
 ## Pull requests
 
 Branch from `master`. Use a conventional commit message (`feat`, `fix`, `chore`, `docs`, `test`, or `ci`). The pull request should say which Klondike behavior changed and how you tested it.
+
+Publishing a GitHub release whose tag matches `Cargo.toml` publishes that version to crates.io.
