@@ -60,7 +60,7 @@ cargo audit
 
 ## Publish
 
-Publishing a GitHub release runs [publish.yml](.github/workflows/publish.yml). The release tag must be `v` plus the version in `Cargo.toml`, such as `v0.1.0`. The workflow checks formatting, Clippy, and tests, then publishes `rumenx-solitaire` with `CARGO_REGISTRY_TOKEN`.
+Publishing a GitHub release runs [publish.yml](.github/workflows/publish.yml) when that file is already in the tagged commit. The release tag must be `v` plus the version in `Cargo.toml`, such as `v0.1.0`. The workflow checks formatting, Clippy, and tests, then publishes `rumenx-solitaire` with `CARGO_REGISTRY_TOKEN`. Actions can also start the same workflow with **Run workflow** on `master`.
 
 ## Project documents
 
